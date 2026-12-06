@@ -1,2 +1,26 @@
-# Maritime_Attack_Prediction1
-Predictive framework for maritime attack risk analysis using historical incident data, spatiotemporal feature engineering, and CatBoost machine learning, with an interactive SWIFT Radar interface.
+# SWIFT Radar – Maritime Attack Risk Prediction
+
+## About the Project
+SWIFT Radar is a machine learning project focused on analyzing and predicting maritime attack risk across different geographical regions and time periods.
+
+## Dataset
+The dataset was independently collected and compiled by our team from multiple maritime security reports, official sources, and historical incident records.
+
+The collected data was manually reviewed, cleaned, standardized, and structured to create a unified dataset for analysis and predictive modeling.
+
+## Methodology
+- Data collection and integration.
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis (EDA).
+- Spatiotemporal feature engineering using KDE and Hawkes-inspired features.
+- CatBoost multiclass classification.
+- Interactive visualization through the SWIFT Radar interface.
+
+## Technologies
+Python | CatBoost | Machine Learning | Data Analysis
+
+## Project Goal
+To develop a data-driven framework for estimating maritime attack risk and presenting predictive insights through an interactive interface.
+
+## Academic Project
+Developed as part of an academic project in Artificial Intelligence and Machine Learning.
