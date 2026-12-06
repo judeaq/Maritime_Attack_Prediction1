@@ -3,6 +3,16 @@
 ## About the Project
 SWIFT Radar is a machine learning project focused on analyzing and predicting maritime attack risk across different geographical regions and time periods.
 
+## Repository Files
+
+- **Maritime_Incident_Dataset.csv:** A dataset independently collected, cleaned, and organized by our team from multiple maritime security reports and sources.
+
+- **Maritime_Attack_Risk_Model.ipynb:** The main notebook for data preprocessing, feature engineering, model development, and evaluation.
+
+- **Maritime_Attack_Risk_PredectTest.ipynb:** An additional notebook for prediction and testing.
+
+- **SWIFT_Radar_Interface.html:** The interactive interface for exploring maritime attack risk results and forecasts.
+
 ## Dataset
 The dataset was independently collected and compiled by our team from multiple maritime security reports, official sources, and historical incident records.
 
