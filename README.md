@@ -1,36 +1,56 @@
-# SWIFT Radar – Maritime Attack Risk Prediction
+# Maritime Terrorist Attack Risk Prediction
 
 ## About the Project
-SWIFT Radar is a machine learning project focused on analyzing and predicting maritime attack risk across different geographical regions and time periods.
+
+SWIFT Radar is an Artificial Intelligence and Machine Learning project designed to analyze historical maritime incidents and predict maritime terrorist attack risks across geographical regions and time periods.
+
+The project integrates independently collected maritime incident data, AI-assisted information extraction, spatiotemporal analysis, and machine learning to generate regional risk forecasts.
+
+## Project Objectives
+
+- Build a unified maritime incident dataset from multiple historical and contemporary sources.
+- Analyze geographical and temporal attack patterns.
+- Develop a machine learning model for maritime attack risk prediction.
+- Generate regional and monthly risk forecasts.
+- Visualize predictive results through an interactive radar interface.
 
 ## Project Files
 
-- **Maritime-Terrorist-Attack-Prediction.ipynb:** A notebook containing prediction experiments, testing procedures, and evaluation of the model's prediction performance.
-
-- **Maritime_Attack_Risk_Model.ipynb:** The main notebook for data preprocessing, feature engineering, model development, and model evaluation.
-
-- **Maritime_Incident_Dataset.csv:** A dataset independently collected, cleaned, and organized by our team from multiple maritime security reports and sources.
-
-- **SWIFT_Radar_Interface.html:** The interactive interface for exploring maritime attack risk results and forecasts.
+- **Maritime_Attack_Risk_Model.ipynb:** Main notebook for data preprocessing, exploratory analysis, feature engineering, model development, and evaluation.
+- **Maritime-Terrorist-Attack-Prediction.ipynb:** Prediction experiments, testing, and model performance assessment.
+- **Maritime_Incident_Dataset.csv:** Independently collected and cleaned maritime incident dataset.
+- **SWIFT_Radar_Interface.html:** Interactive interface for exploring geographical risk distributions and future forecasts.
 
 ## Dataset
-The dataset was independently collected and compiled by our team from multiple maritime security reports, official sources, and historical incident records.
 
-The collected data was manually reviewed, cleaned, standardized, and structured to create a unified dataset for analysis and predictive modeling.
+The dataset was independently collected and compiled by our team from multiple maritime security reports, official publications, and historical incident sources.
+
+- **Coverage:** May 1970 – November 2026.
+- **Records:** 2,040 maritime incidents.
+- **Attributes:** 15.
+- **Geographical Coverage:** 25 regions.
+
+Data collection involved AI-assisted information extraction, manual review, cleaning, standardization, and incident classification.
+
+**Main Sources:** JMIC, UKMTO, IMB, ReCAAP ISC, IMO, and IFC-IOR.
 
 ## Methodology
-- Data collection and integration.
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Spatiotemporal feature engineering using KDE and Hawkes-inspired features.
-- CatBoost multiclass classification.
-- Interactive visualization through the SWIFT Radar interface.
+
+1. Data Collection and AI-Assisted Information Extraction.
+2. Data Cleaning and Exploratory Data Analysis (EDA).
+3. Spatiotemporal Feature Engineering using Kernel Density Estimation (KDE) and Hawkes-inspired features.
+4. CatBoost Multiclass Classification.
+5. Model Testing, Evaluation, and Risk Forecasting.
+6. Interactive Geographical Visualization through SWIFT Radar.
 
 ## Technologies
-Python | CatBoost | Machine Learning | Data Analysis
 
-## Project Goal
-To develop a data-driven framework for estimating maritime attack risk and presenting predictive insights through an interactive interface.
+Python | CatBoost | Machine Learning | LLMs | Pandas | NumPy | HTML | CSS | JavaScript
+
+## Project Outcomes
+
+An integrated machine learning framework that transforms historical maritime incident data into geographical and temporal risk forecasts, presented through an interactive interface to support maritime security analysis.
 
 ## Academic Project
-Developed as part of an academic project in Artificial Intelligence and Machine Learning.
+
+Developed as part of an Artificial Intelligence and Machine Learning graduation project.
